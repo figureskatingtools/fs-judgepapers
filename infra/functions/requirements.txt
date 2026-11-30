@@ -2,8 +2,8 @@ azure-functions~=2.4.0
 azure-storage-blob~=12.31.1
 azure-identity~=1.27.0
 azure-data-tables~=12.7.0
-pypdf~=7.0.1
-reportlab~=5.1.0
+pypdf~=7.2.0
+reportlab~=5.1.2
 pdfminer.six==20260107
 pillow~=13.0
 tzdata~=2026.6
